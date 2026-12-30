@@ -1,76 +1,72 @@
-<h1 align="center">Hi 👋, I'm Lisa Emesowum</h1>
-<h3 align="center">I'm currently exploring the world of software engineering. I won't say I'm passionate just yet — I’m still discovering what I can become in this space. But I’m giving it my best and excited to see how far I can go!</h3>
+# 👋 Hi, I'm Lisa Emesowum Amarachi
 
+### Software Engineer | Full-Stack Developer
 
-<p align="left"> 
-  <a href="https://twitter.com/iamli_sa" target="blank">
-    <img src="https://img.shields.io/twitter/follow/iamli_sa?logo=twitter&style=for-the-badge" alt="iamli_sa" />
-  </a> 
-</p>
+I'm Lisa, a Software Engineer focused on developing modern web and mobile applications. I enjoy working with technology, bringing creative ideas to life and building digital solutions that are functional, accessible and user-friendly.
+
+I'm always exploring new ways to improve my skills, take on challenges and grow as a developer. My goal is to create meaningful digital experiences and contribute to projects that make a difference.
+---
+
+### 🚀 About Me
+
+- 💻 Software Engineer and Full-Stack Developer.
+- 🌱 Continuously learning and improving my development skills.
+- 🔭 Building web and mobile applications.
+- 👯 Open to collaborating on exciting software projects.
+- 🎯 Interested in creating innovative digital solutions.
+- 📫 Reach me at: [**lisaemesowum7@gmail.com**](mailto\:lisaemesowum7@gmail.com)
+- ⚡ Outside programming, I enjoy football, video games and relaxing.
 
 ---
 
-- 🔭I'm still a beginner, but I’ve already built a few small projects like: - 🖥️ Cloned some popular website layouts [🔐 An ATM Card simulation project](https://github.com/lisaemesowum/AtmCard.git)
+### 🛠️ Languages and Technologies
 
-- 🌱 I’m currently learning **- JavaScript - C Programming - ReactJS - SQL**
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react,reactnative,python,django,java,c,postgres,mongodb,firebase,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,react,reactnative,python,django,java,c,postgres,mongodb,firebase,git,github,vscode)" />
+\</p>
 
-- 👯 I’m looking to collaborate on **just stay tune**
+---
 
-- 📫 How to reach me **lisaemesowum7@gmail.co**
+### 💼 Featured Projects
 
-- ⚡ Fun fact **When I'm not coding, you can find me playing football, playing video games, or taking a good nap 😴.**
+**💊 NaijaMeds**
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Connect+With+Me+On+Socials" alt="Typing Animation" />
-</h3>
+A project focused on making medication-related services more accessible.
 
-<p align="center">
-  <a href="https://twitter.com/iamli_sa" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" />
-  </a>
-  <a href="https://linkedin.com/in/lisaemsowum" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://instagram.com/kinglisa_1" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
-  </a>
-  <a href="https://www.youtube.com/c/kinglisa10" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40" />
-  </a>
-</p>
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> 
-    <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> 
-  </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> 
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> 
-  </a>
-    <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> 
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="python" width="40" height="40"/>  
-  </a>
-</p>
+🔗 [View Project](https://github.com/lisaemesowum/naijameds)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=lisaemesowum&show_icons=true&locale=en&layout=compact" alt="lisaemesowum" /></p>
+**PhoneVendor**
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=lisaemesowum&show_icons=true&locale=en" alt="lisaemesowum" /></p>
+A programming project demonstrating ATM card simulation functionality.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=lisaemesowum&" alt="lisaemesowum" /></p>
+🔗 [View Project](https://github.com/lisaemesowum/Phone_vendor)
+
+**🌐 Personal Portfolio**
+
+My personal portfolio showcasing my development journey, skills and projects.
+
+🔗 [View Portfolio](https://github.com/lisaemesowum/Lisa-s_Profolio)
+
+---
+
+### 🤝 Connect With Me
+
+\<p align="left"> \<a href="[https://twitter.com/iamli_sa](https://twitter.com/iamli_sa)"> \<img src="[https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/Twitter-000000?style=for-the-badge\&logo=x\&logoColor=white)" /> \</a> \<a href="[https://linkedin.com/in/lisaemsowum](https://linkedin.com/in/lisaemsowum)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://instagram.com/kinglisa_1](https://instagram.com/kinglisa_1)"> \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> \</a> \<a href="[https://www.youtube.com/c/kinglisa10](https://www.youtube.com/c/kinglisa10)"> \<img src="[https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" /> \</a> \</p>
+
+---
+
+### 📊 GitHub Statistics
+
+\<p align="center"> \<img src="[https://github-readme-stats.vercel.app/api?username=lisaemesowum&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=lisaemesowum\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="170" /> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=lisaemesowum&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=lisaemesowum\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" /> \</p>
+
+\<p align="center"> \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=lisaemesowum&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=lisaemesowum\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+\<p align="center">
+\### ✨ "Turning ideas into reality, one line of code at a time."
+\</p>
+
+\<p align="center">
+Thanks for visiting my profile! Let's build something amazing together. 💜
+\</p>
